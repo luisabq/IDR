@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{29CD9813-47C8-4912-31A4-B89CD29A7F2A}",
+	"EngineAssociation": "{BBBC1BBC-43A5-FA81-9248-4BAC0C6EA467}",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -10,6 +10,10 @@
 			"TargetAllowList": [
 				"Editor"
 			]
+		},
+		{
+			"Name": "MovieRenderPipeline",
+			"Enabled": true
 		}
 	]
 }
